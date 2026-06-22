@@ -3,6 +3,7 @@ import pandas as pd # pandas used for data manipulation on dataframe
 import seaborn as sns
 import matplotlib.pyplot as plt
 import warnings
+
 warnings.filterwarnings( "ignore" )
 df=pd.read_csv("births.csv",header=0)
 df.head()
